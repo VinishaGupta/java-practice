@@ -8,6 +8,16 @@ public class Main {
         long b=a;
         System.out.println(b);
 
+//        explicit
+
+        float c=45.98f;
+        long d=4444444l;
+
+        int e=(int)c;
+        double g=(double)d;
+
+        System.out.println(e);
+        System.out.println(g);
 
 
 
